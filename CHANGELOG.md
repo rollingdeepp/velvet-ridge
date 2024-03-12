@@ -5,3 +5,4 @@
 - 2024-03-09: optimize tokenURI loop
 - 2024-03-09: add CI workflow
 - 2024-03-09: add frontend skeleton
+- 2024-03-12: optimize tokenURI loop

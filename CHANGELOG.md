@@ -11,3 +11,4 @@
 - 2024-03-13: add collection config
 - 2024-04-05: optimize tokenURI loop
 - 2024-04-05: document deployment steps
+- 2024-04-09: document deployment steps

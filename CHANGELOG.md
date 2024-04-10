@@ -14,3 +14,4 @@
 - 2024-04-09: document deployment steps
 - 2024-04-09: bump dependency versions
 - 2024-04-10: optimize tokenURI loop
+- 2024-04-10: add security notes

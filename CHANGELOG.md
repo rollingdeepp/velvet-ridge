@@ -16,3 +16,4 @@
 - 2024-04-10: optimize tokenURI loop
 - 2024-04-10: add security notes
 - 2024-04-10: add CI workflow
+- 2024-04-11: add pinata upload helper

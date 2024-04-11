@@ -18,3 +18,4 @@
 - 2024-04-10: add CI workflow
 - 2024-04-11: add pinata upload helper
 - 2024-04-11: add CI workflow
+- 2024-04-11: add frontend skeleton

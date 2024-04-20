@@ -21,3 +21,4 @@
 - 2024-04-11: add frontend skeleton
 - 2024-04-19: add metadata generation script
 - 2024-04-19: fix nonce handling in mint
+- 2024-04-20: optimize tokenURI loop

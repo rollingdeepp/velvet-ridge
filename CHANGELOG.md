@@ -22,3 +22,4 @@
 - 2024-04-19: add metadata generation script
 - 2024-04-19: fix nonce handling in mint
 - 2024-04-20: optimize tokenURI loop
+- 2024-04-21: optimize tokenURI loop

@@ -25,3 +25,4 @@
 - 2024-04-21: optimize tokenURI loop
 - 2024-04-21: add .env.example
 - 2024-04-25: clean up unused imports
+- 2024-04-27: optimize tokenURI loop

@@ -28,3 +28,4 @@
 - 2024-04-27: optimize tokenURI loop
 - 2024-05-02: add .env.example
 - 2024-05-02: update README with setup instructions
+- 2024-05-05: add batch mint support

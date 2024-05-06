@@ -31,3 +31,4 @@
 - 2024-05-05: add batch mint support
 - 2024-05-06: add tests for the allowlist
 - 2024-05-06: optimize tokenURI loop
+- 2024-05-06: refactor contract for gas efficiency

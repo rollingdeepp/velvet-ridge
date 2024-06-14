@@ -33,3 +33,4 @@
 - 2024-05-06: optimize tokenURI loop
 - 2024-05-06: refactor contract for gas efficiency
 - 2024-06-14: add frontend skeleton
+- 2024-06-14: update contract compiler

@@ -35,3 +35,4 @@
 - 2024-06-14: add frontend skeleton
 - 2024-06-14: update contract compiler
 - 2024-06-14: tweak gas limits in config
+- 2024-06-15: style landing page

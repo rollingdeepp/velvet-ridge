@@ -36,3 +36,4 @@
 - 2024-06-14: update contract compiler
 - 2024-06-14: tweak gas limits in config
 - 2024-06-15: style landing page
+- 2024-06-28: add metadata generation script

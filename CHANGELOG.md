@@ -38,3 +38,4 @@
 - 2024-06-15: style landing page
 - 2024-06-28: add metadata generation script
 - 2024-06-28: optimize tokenURI loop
+- 2024-06-30: improve error handling in deploy script

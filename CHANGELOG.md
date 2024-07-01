@@ -41,3 +41,4 @@
 - 2024-06-30: improve error handling in deploy script
 - 2024-06-30: wire up wallet connect
 - 2024-06-30: add metadata generation script
+- 2024-07-01: tweak gas limits in config

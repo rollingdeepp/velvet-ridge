@@ -44,3 +44,4 @@
 - 2024-07-01: tweak gas limits in config
 - 2024-07-01: add .env.example
 - 2024-07-02: add tests for the allowlist
+- 2024-07-02: tweak gas limits in config

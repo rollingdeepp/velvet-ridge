@@ -47,3 +47,4 @@
 - 2024-07-02: tweak gas limits in config
 - 2024-07-05: update README with setup instructions
 - 2024-07-06: update contract compiler
+- 2024-07-08: bump dependency versions

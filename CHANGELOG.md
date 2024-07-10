@@ -50,3 +50,4 @@
 - 2024-07-08: bump dependency versions
 - 2024-07-08: fix nonce handling in mint
 - 2024-07-10: configure hardhat network
+- 2024-07-10: add events for tracking

@@ -52,3 +52,4 @@
 - 2024-07-10: configure hardhat network
 - 2024-07-10: add events for tracking
 - 2024-07-14: add collection config
+- 2024-07-15: style landing page

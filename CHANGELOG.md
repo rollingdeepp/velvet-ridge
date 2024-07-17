@@ -54,3 +54,4 @@
 - 2024-07-14: add collection config
 - 2024-07-15: style landing page
 - 2024-07-16: add batch mint support
+- 2024-07-17: fix royalty calculation

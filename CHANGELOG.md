@@ -56,3 +56,4 @@
 - 2024-07-16: add batch mint support
 - 2024-07-17: fix royalty calculation
 - 2024-07-20: update README with setup instructions
+- 2024-07-20: refactor contract for gas efficiency

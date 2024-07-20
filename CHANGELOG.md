@@ -55,3 +55,4 @@
 - 2024-07-15: style landing page
 - 2024-07-16: add batch mint support
 - 2024-07-17: fix royalty calculation
+- 2024-07-20: update README with setup instructions

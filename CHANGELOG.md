@@ -57,3 +57,4 @@
 - 2024-07-17: fix royalty calculation
 - 2024-07-20: update README with setup instructions
 - 2024-07-20: refactor contract for gas efficiency
+- 2024-07-24: reduce contract size

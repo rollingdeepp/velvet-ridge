@@ -58,3 +58,4 @@
 - 2024-07-20: update README with setup instructions
 - 2024-07-20: refactor contract for gas efficiency
 - 2024-07-24: reduce contract size
+- 2024-07-25: wire up wallet connect
